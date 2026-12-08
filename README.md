@@ -139,3 +139,19 @@ python lab08/src/lab8.py
 
 Needs the trained Lab 7 weights in `data/lab07/`. ONNX files go to
 `data/lab08/` (not committed). See `lab08/report.md`.
+
+## Lab 9: benchmarking
+
+A benchmark of the Lab 3 CNN on the laptop CPU, run by a protocol written
+before measuring (`lab09/protocol.md`): latency percentiles and cold start,
+throughput against batch size, thread scaling, a roofline experiment
+(matrix products and element-wise add), CodeCarbon energy estimates, and
+PyTorch against ONNX Runtime over 5 alternating rounds.
+
+```powershell
+python lab09/src/print_versions.py
+python lab09/src/lab9.py
+```
+
+Run it plugged in with other apps closed; it takes about 2 minutes. Needs the
+Lab 6 checkpoint in `data/lab06/`. See `lab09/report.md`.

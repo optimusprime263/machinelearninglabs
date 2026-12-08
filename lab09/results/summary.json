@@ -1,0 +1,136 @@
+{
+  "environment": {
+    "plugged_in": true,
+    "battery_percent": 96,
+    "torch_threads_default": 6,
+    "logical_cpus": 12,
+    "physical_cores": 6,
+    "other_processes_using_cpu": [
+      {
+        "process": "Notepad.exe",
+        "cpu_percent": 12.4
+      },
+      {
+        "process": "claude.exe",
+        "cpu_percent": 9.6
+      },
+      {
+        "process": "claude.exe",
+        "cpu_percent": 9.4
+      },
+      {
+        "process": "System",
+        "cpu_percent": 7.7
+      },
+      {
+        "process": "dwm.exe",
+        "cpu_percent": 4.5
+      },
+      {
+        "process": "FMService64.exe",
+        "cpu_percent": 2.2
+      },
+      {
+        "process": "msedgewebview2.exe",
+        "cpu_percent": 1.8
+      },
+      {
+        "process": "chrome.exe",
+        "cpu_percent": 1.4
+      }
+    ],
+    "torch": "2.3.1+cpu",
+    "onnxruntime": "1.18.0"
+  },
+  "single_sample": {
+    "p50_ms": 0.25379995349794626,
+    "p95_ms": 0.3019500814843923,
+    "p99_ms": 0.3284359397366643,
+    "mean_ms": 0.25596899911761284,
+    "std_ms": 0.030422804651355873,
+    "min_ms": 0.19560009241104126,
+    "max_ms": 0.33199996687471867
+  },
+  "cold_start": [
+    {
+      "process": 1,
+      "call_1_ms": 3.8941000821068883,
+      "call_2_ms": 0.2880000974982977,
+      "calls_3_to_10_median_ms": 0.19840005552396178
+    },
+    {
+      "process": 2,
+      "call_1_ms": 3.6226999945938587,
+      "call_2_ms": 0.2125999890267849,
+      "calls_3_to_10_median_ms": 0.18864998128265142
+    },
+    {
+      "process": 3,
+      "call_1_ms": 3.4991001011803746,
+      "call_2_ms": 0.20839995704591274,
+      "calls_3_to_10_median_ms": 0.18074997933581471
+    },
+    {
+      "process": 4,
+      "call_1_ms": 3.9186999201774597,
+      "call_2_ms": 0.22749998606741428,
+      "calls_3_to_10_median_ms": 0.1894999877549708
+    },
+    {
+      "process": 5,
+      "call_1_ms": 4.001499968580902,
+      "call_2_ms": 0.255799968726933,
+      "calls_3_to_10_median_ms": 0.20429998403415084
+    }
+  ],
+  "throughput_plateau_batch": 2,
+  "machine_balance_flop_per_byte": {
+    "base 2.3 GHz": 8.624999999999998,
+    "boost 4.2 GHz": 15.750000000000002
+  },
+  "peak_gflops": {
+    "base 2.3 GHz": 441.59999999999997,
+    "boost 4.2 GHz": 806.4000000000001
+  },
+  "peak_memory_gbs": 51.2,
+  "energy": [
+    {
+      "run": "training: 2 epochs, 55,000 images",
+      "seconds": 40.0,
+      "energy_kwh": 0.00014088227194893692,
+      "cpu_energy_kwh": 8.324648737907409e-05,
+      "ram_energy_kwh": 5.7635784569862846e-05,
+      "cpu_power_w": 7.5,
+      "ram_power_w": 5.195822238922119,
+      "emissions_kg_co2eq": 8.921059930168142e-05,
+      "grid_g_co2eq_per_kwh": 633.228,
+      "ram_total_gb": 13.855525970458984,
+      "cpu_model_detected": "AMD Ryzen 5 5600U with Radeon Graphics",
+      "country": "Poland"
+    },
+    {
+      "run": "inference: 10,000 test images, one at a time",
+      "seconds": 3.8,
+      "energy_kwh": 1.357651628135822e-05,
+      "cpu_energy_kwh": 8.021120230356853e-06,
+      "ram_energy_kwh": 5.555396051001367e-06,
+      "cpu_power_w": 7.5,
+      "ram_power_w": 5.195822238922119,
+      "emissions_kg_co2eq": 8.597030251811902e-06,
+      "grid_g_co2eq_per_kwh": 633.228,
+      "ram_total_gb": 13.855525970458984,
+      "cpu_model_detected": "AMD Ryzen 5 5600U with Radeon Graphics",
+      "country": "Poland"
+    }
+  ],
+  "runtime_comparison": {
+    "max_abs_logit_difference": 7.62939453125e-06,
+    "pytorch_p50_mean_ms": 0.24004000006243587,
+    "pytorch_p50_std_ms": 0.03666813223075281,
+    "onnxruntime_p50_mean_ms": 0.05509998882189393,
+    "onnxruntime_p50_std_ms": 0.0009374012922244079,
+    "difference_ms": 0.18494001124054193,
+    "ranges_overlap": false,
+    "mann_whitney_p": 0.007936507936507936
+  }
+}

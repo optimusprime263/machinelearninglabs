@@ -1,0 +1,3 @@
+run,seconds,energy_kwh,cpu_energy_kwh,ram_energy_kwh,cpu_power_w,ram_power_w,emissions_kg_co2eq,grid_g_co2eq_per_kwh,ram_total_gb,cpu_model_detected,country
+"training: 2 epochs, 55,000 images",40.0,0.00014088227194893692,8.324648737907409e-05,5.7635784569862846e-05,7.5,5.195822238922119,8.921059930168142e-05,633.228,13.855525970458984,AMD Ryzen 5 5600U with Radeon Graphics,Poland
+"inference: 10,000 test images, one at a time",3.8,1.357651628135822e-05,8.021120230356853e-06,5.555396051001367e-06,7.5,5.195822238922119,8.597030251811902e-06,633.228,13.855525970458984,AMD Ryzen 5 5600U with Radeon Graphics,Poland
