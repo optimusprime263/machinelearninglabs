@@ -1,0 +1,25 @@
+{
+  "model": "pruned Lab 7 CNN: conv 1->16, conv 16->32, linear 1568->320, linear 320->10",
+  "weights_file": "model.pt",
+  "weights_sha256": "52f8670307969e87825ac1fa591d416ed9e56a6239b5b737966b91daf90421c1",
+  "parameters": 510090,
+  "input_schema": "image: 28 x 28 list of lists of float32 pixel values in [0, 1] (pixel / 255), grayscale",
+  "preprocessing": "(x - 0.286) / 0.353, the training normalisation of Labs 6-8",
+  "output_schema": "probabilities: 10 floats summing to 1, in class order",
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "lab8_test_accuracy_10000": 0.923,
+  "regression_threshold": 0.903,
+  "accuracy_test_1000": 0.922,
+  "test_1000_sha256": "c9eac6e2807233ac496a073e67b3d1f46ea899cbe6c2ea3f01743c85c4d3dc2a"
+}

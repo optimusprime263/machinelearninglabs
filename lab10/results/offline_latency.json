@@ -1,0 +1,40 @@
+{
+  "protocol": "10 warm-up + 1000 recorded calls, batch 1, fixed 1000 test images",
+  "python": "3.11.8",
+  "torch": "2.3.1+cpu",
+  "default_threads": 6,
+  "rows": [
+    {
+      "path": "model",
+      "threads": 1,
+      "p50_ms": 0.6649,
+      "p95_ms": 1.1944,
+      "p99_ms": 1.3048,
+      "mean_ms": 0.8326
+    },
+    {
+      "path": "handler",
+      "threads": 1,
+      "p50_ms": 1.5368,
+      "p95_ms": 1.6882,
+      "p99_ms": 1.8224,
+      "mean_ms": 1.3243
+    },
+    {
+      "path": "model",
+      "threads": 6,
+      "p50_ms": 0.5816,
+      "p95_ms": 0.8454,
+      "p99_ms": 0.9907,
+      "mean_ms": 0.6513
+    },
+    {
+      "path": "handler",
+      "threads": 6,
+      "p50_ms": 0.9231,
+      "p95_ms": 1.2666,
+      "p99_ms": 1.3207,
+      "mean_ms": 0.9915
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+2026-12-08 17:43:03,096 INFO lab10.demo: phase 1, normal images 0-499: sent 500 requests, accuracy 0.932
+2026-12-08 17:43:03,126 INFO lab10.demo: drift check after phase 1: alert=False, KS p=0.294, PSI=0.019
+2026-12-08 17:43:06,472 INFO lab10.demo: phase 2, images 500-999 shifted by +0.2: sent 500 requests, accuracy 0.874
+2026-12-08 17:43:06,556 WARNING lab10.monitoring: DRIFT ALERT: KS p = 1.06e-131 < 0.01; PSI = 3.683 > 0.2
+2026-12-08 17:43:06,560 INFO lab10.demo: drift check after phase 2: alert=True, KS p=1.06e-131, PSI=3.683

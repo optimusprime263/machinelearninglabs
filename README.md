@@ -155,3 +155,30 @@ python lab09/src/lab9.py
 
 Run it plugged in with other apps closed; it takes about 2 minutes. Needs the
 Lab 6 checkpoint in `data/lab06/`. See `lab09/report.md`.
+
+## Lab 10: deployment and MLOps
+
+The pruned Lab 7 CNN (92.30 % in Lab 8) served as a REST API, with tests,
+CI, a load test, request logging, drift detection and a retraining policy.
+
+- `lab10/service/`: FastAPI app. The model loads once at startup;
+  `POST /predict` takes `{"image": 28 x 28 values in [0, 1]}` and returns 10
+  class probabilities; `GET /health`; `GET /drift`. Bad input gets a 400
+  with the reason. Every request is one line in `lab10/logs/requests.jsonl`.
+- `lab10/tests/`: preprocessing, API, regression gate (accuracy on fixed
+  1000 test images at least 90.30 %), monitoring and policy tests.
+- `.github/workflows/lab10.yml`: runs the tests on every push.
+
+```powershell
+cd lab10
+pip install -r requirements-loadtest.txt
+pytest -v
+python scripts/offline_latency.py
+python scripts/run_loadtest.py
+python scripts/simulate_drift.py
+uvicorn service.app:app --port 8010
+```
+
+`scripts/make_artifacts.py` rebuilt `lab10/artifacts/` from the Lab 7
+checkpoint and the Fashion-MNIST data in `data/`; the artifacts are
+committed, so the steps above need neither. See `lab10/report.md`.

@@ -1,0 +1,1 @@
+{"time": "2026-12-08T16:43:06.532+00:00", "n": 500, "feature": "mean pixel value", "recent_mean": 0.47194932800000006, "reference_mean": 0.28556570410728455, "ks_statistic": 0.556, "ks_p_value": 1.0605652567557201e-131, "psi": 3.6825507915261344, "alert": true, "reasons": ["KS p = 1.06e-131 < 0.01", "PSI = 3.683 > 0.2"]}

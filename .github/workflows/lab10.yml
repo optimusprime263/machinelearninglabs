@@ -1,0 +1,26 @@
+name: lab10-tests
+
+# Every push to any branch: install the service's dependencies and run the Lab 10 tests
+# (preprocessing unit tests, API tests, the accuracy regression gate, monitoring, policy).
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: lab10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: lab10/requirements.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run tests
+        run: pytest -v

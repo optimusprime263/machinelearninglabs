@@ -1,0 +1,215 @@
+{
+  "shift": "+0.2 to every pixel, clipped to [0, 1]",
+  "phase1_normal": {
+    "accuracy": 0.932,
+    "drift_check": {
+      "time": "2026-12-08T16:43:03.120+00:00",
+      "n": 500,
+      "feature": "mean pixel value",
+      "recent_mean": 0.292151322,
+      "reference_mean": 0.28556570410728455,
+      "ks_statistic": 0.0456,
+      "ks_p_value": 0.2937360868224353,
+      "psi": 0.01923326267839696,
+      "alert": false,
+      "reasons": []
+    }
+  },
+  "phase2_shifted": {
+    "accuracy": 0.874,
+    "drift_check": {
+      "time": "2026-12-08T16:43:06.532+00:00",
+      "n": 500,
+      "feature": "mean pixel value",
+      "recent_mean": 0.47194932800000006,
+      "reference_mean": 0.28556570410728455,
+      "ks_statistic": 0.556,
+      "ks_p_value": 1.0605652567557201e-131,
+      "psi": 3.6825507915261344,
+      "alert": true,
+      "reasons": [
+        "KS p = 1.06e-131 < 0.01",
+        "PSI = 3.683 > 0.2"
+      ]
+    }
+  },
+  "sweep": [
+    {
+      "kind": "brighter",
+      "size": 0.0,
+      "mean_pixel": 0.2922,
+      "ks_p_value": 0.2937360868224353,
+      "psi": 0.0192,
+      "alert": false,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "brighter",
+      "size": 0.01,
+      "mean_pixel": 0.3021,
+      "ks_p_value": 0.009748672150829394,
+      "psi": 0.0449,
+      "alert": true,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "brighter",
+      "size": 0.02,
+      "mean_pixel": 0.3119,
+      "ks_p_value": 3.7612469844263896e-05,
+      "psi": 0.0974,
+      "alert": true,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "brighter",
+      "size": 0.05,
+      "mean_pixel": 0.3414,
+      "ks_p_value": 1.0335584625188624e-16,
+      "psi": 0.3257,
+      "alert": true,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "brighter",
+      "size": 0.1,
+      "mean_pixel": 0.3895,
+      "ks_p_value": 1.0569509302426445e-46,
+      "psi": 1.2827,
+      "alert": true,
+      "accuracy": 0.922
+    },
+    {
+      "kind": "brighter",
+      "size": 0.2,
+      "mean_pixel": 0.4794,
+      "ks_p_value": 4.5300752054111914e-130,
+      "psi": 3.7274,
+      "alert": true,
+      "accuracy": 0.914
+    },
+    {
+      "kind": "brighter",
+      "size": 0.3,
+      "mean_pixel": 0.5608,
+      "ks_p_value": 2.1181684199997775e-262,
+      "psi": 5.9897,
+      "alert": true,
+      "accuracy": 0.862
+    },
+    {
+      "kind": "lower contrast",
+      "size": 0.0,
+      "mean_pixel": 0.2922,
+      "ks_p_value": 0.2937360868224353,
+      "psi": 0.0192,
+      "alert": false,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "lower contrast",
+      "size": 0.01,
+      "mean_pixel": 0.2892,
+      "ks_p_value": 0.4644865202129033,
+      "psi": 0.0194,
+      "alert": false,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "lower contrast",
+      "size": 0.02,
+      "mean_pixel": 0.2863,
+      "ks_p_value": 0.6662071364197953,
+      "psi": 0.0174,
+      "alert": false,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "lower contrast",
+      "size": 0.05,
+      "mean_pixel": 0.2775,
+      "ks_p_value": 0.32390418904676777,
+      "psi": 0.0343,
+      "alert": false,
+      "accuracy": 0.934
+    },
+    {
+      "kind": "lower contrast",
+      "size": 0.1,
+      "mean_pixel": 0.2629,
+      "ks_p_value": 0.0030153517643761556,
+      "psi": 0.0865,
+      "alert": true,
+      "accuracy": 0.932
+    },
+    {
+      "kind": "lower contrast",
+      "size": 0.2,
+      "mean_pixel": 0.2337,
+      "ks_p_value": 6.129917571677136e-13,
+      "psi": 0.3592,
+      "alert": true,
+      "accuracy": 0.926
+    },
+    {
+      "kind": "lower contrast",
+      "size": 0.3,
+      "mean_pixel": 0.2045,
+      "ks_p_value": 8.212107768467915e-31,
+      "psi": 1.1488,
+      "alert": true,
+      "accuracy": 0.912
+    }
+  ],
+  "policy_week": [
+    {
+      "day": 1,
+      "shifted": false,
+      "alert": false,
+      "retrain": false,
+      "reason": "no trigger"
+    },
+    {
+      "day": 2,
+      "shifted": false,
+      "alert": false,
+      "retrain": false,
+      "reason": "no trigger"
+    },
+    {
+      "day": 3,
+      "shifted": true,
+      "alert": true,
+      "retrain": false,
+      "reason": "no trigger"
+    },
+    {
+      "day": 4,
+      "shifted": true,
+      "alert": true,
+      "retrain": false,
+      "reason": "no trigger"
+    },
+    {
+      "day": 5,
+      "shifted": true,
+      "alert": true,
+      "retrain": true,
+      "reason": "drift alert on each of the last 3 days"
+    },
+    {
+      "day": 6,
+      "shifted": true,
+      "alert": true,
+      "retrain": true,
+      "reason": "drift alert on each of the last 3 days"
+    },
+    {
+      "day": 7,
+      "shifted": true,
+      "alert": true,
+      "retrain": true,
+      "reason": "drift alert on each of the last 3 days"
+    }
+  ]
+}

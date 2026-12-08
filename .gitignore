@@ -4,3 +4,12 @@ __pycache__/
 .ipynb_checkpoints/
 ~$*
 data/
+
+# Models trained on Fitness-AQA: kept out of the public repo until the authors' terms allow it
+project/demo/models/
+# Local checks on Fitness-AQA images (study use only, never committed)
+project/local_review/
+# Local test videos of the author (never committed)
+project/demo/local/
+# Lab 10: per-level load test request logs (large; the summary is in lab10/results)
+lab10/logs/loadtest/

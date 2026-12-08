@@ -1,0 +1,62 @@
+{
+  "seconds_per_level": 40,
+  "warmup_requests": 20,
+  "rows": [
+    {
+      "users": 1,
+      "requests": 7188,
+      "failures": 0,
+      "rps": 189.2,
+      "client_p50_ms": 5.0,
+      "client_p95_ms": 5.0,
+      "client_p99_ms": 6.0,
+      "client_mean_ms": 4.7,
+      "server_p50_ms": 1.299,
+      "server_p95_ms": 1.775,
+      "server_p99_ms": 1.91,
+      "server_logged": 7188
+    },
+    {
+      "users": 10,
+      "requests": 9674,
+      "failures": 0,
+      "rps": 253.1,
+      "client_p50_ms": 37.0,
+      "client_p95_ms": 48.0,
+      "client_p99_ms": 70.0,
+      "client_mean_ms": 38.9,
+      "server_p50_ms": 10.01,
+      "server_p95_ms": 15.118,
+      "server_p99_ms": 18.363,
+      "server_logged": 9674
+    },
+    {
+      "users": 50,
+      "requests": 10265,
+      "failures": 0,
+      "rps": 268.9,
+      "client_p50_ms": 180.0,
+      "client_p95_ms": 210.0,
+      "client_p99_ms": 240.0,
+      "client_mean_ms": 185.63,
+      "server_p50_ms": 9.715,
+      "server_p95_ms": 15.487,
+      "server_p99_ms": 19.176,
+      "server_logged": 10265
+    },
+    {
+      "users": 100,
+      "requests": 10340,
+      "failures": 0,
+      "rps": 271.2,
+      "client_p50_ms": 360.0,
+      "client_p95_ms": 410.0,
+      "client_p99_ms": 670.0,
+      "client_mean_ms": 368.7,
+      "server_p50_ms": 9.662,
+      "server_p95_ms": 15.364,
+      "server_p99_ms": 18.981,
+      "server_logged": 10340
+    }
+  ]
+}
