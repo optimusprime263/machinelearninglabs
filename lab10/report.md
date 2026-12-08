@@ -113,18 +113,21 @@ so they can be compared with each other.
 **Tests.** 53 of 53 pass locally (`results/pytest_local.txt`). Accuracy on
 the fixed 1000 images is 92.20 % against the threshold of 90.30 %.
 
-A deliberate fault was tried locally: the serving normalisation changed to
-(x − 0.5) / 0.5. The model still answered every request with plausible
-probabilities, but its accuracy fell to 88.80 %. Two tests failed: the
-regression gate and the check that the serving constants match training.
-This is the failing CI run. The passing run is the commit as it stands.
+A deliberate fault: the serving normalisation changed to (x − 0.5) / 0.5.
+The model still answered every request with plausible probabilities, but
+its accuracy fell to 88.80 %. Two tests failed: the regression gate and the
+check that the serving constants match training. This fault is the failing
+CI run; it lives on its own branch, so `main` stays correct.
 
-CI runs on GitHub (links added after the push):
+CI runs on GitHub Actions (workflow `lab10-tests`, Ubuntu, Python 3.11.18):
 
 | Run | Commit | Result |
 |---|---|---|
-| passing | the Lab 10 commit | to be added |
-| deliberately failing | normalisation set to (x − 0.5) / 0.5 | to be added |
+| [#1, passing](https://github.com/optimusprime263/machinelearninglabs/actions/runs/48112480813) | `8e6c7e0` on `main`, the Lab 10 commit | success in 53 s: 53 tests collected, all passed |
+| [#2, deliberately failing](https://github.com/optimusprime263/machinelearninglabs/actions/runs/48112520704) | `57c4512` on branch `lab10-ci-fail-demo`: normalisation set to (x − 0.5) / 0.5 | failure in 52 s: 2 failed, 51 passed; accuracy 0.888 < 0.903, and constants (0.286, 0.353) ≠ (0.5, 0.5) |
+
+On Linux the failing run printed the same 88.80 % as the local run on
+Windows.
 
 **Offline baseline** (`results/offline_latency.json`), ms:
 
