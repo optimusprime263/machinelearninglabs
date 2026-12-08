@@ -10,7 +10,7 @@ import numpy as np
 import torch
 
 SHAPE = (28, 28)
-MEAN, STD = 0.2860, 0.3530
+MEAN, STD = 0.5, 0.5  # deliberate fault for the failing CI run: not the training normalisation
 
 
 class InputError(ValueError):
