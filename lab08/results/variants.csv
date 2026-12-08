@@ -1,0 +1,9 @@
+variant,parameters,test_accuracy,size_kb,latency_b1_ms,latency_b128_ms
+baseline (fp32),1025866,0.911,4009.9,0.7225,27.168
+pruned (fp32),510090,0.923,1995.2,0.5044,7.842
+distilled (fp32),105866,0.8983,416.2,0.4118,6.65
+dynamic quant,1025866,0.9109,1062.0,0.7759,16.315
+static quant,1025866,0.9099,1019.4,0.9895,11.373
+pruned + static quant,510090,0.9217,514.9,0.8912,5.223
+distilled + static quant,105866,0.8987,115.4,0.8685,5.215
+baseline ONNX Runtime (fp32),1025866,0.911,4008.7,0.2571,6.771

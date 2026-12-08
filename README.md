@@ -123,3 +123,19 @@ python lab07/src/lab7.py
 
 A full run takes about 40 minutes on a laptop CPU. Trained weights are cached in
 `data/lab07/` (not committed); `--fresh` retrains everything. See `lab07/report.md`.
+
+## Lab 8: quantization and export
+
+The Lab 7 models quantized by hand (8, 4 and 2 bits, per-tensor and
+per-channel), with PyTorch dynamic and static INT8 quantization (`fbgemm`),
+and exported to ONNX (checked against PyTorch within 1e-4). One table compares
+accuracy, size and latency of all variants and picks one for Cloud, Edge,
+Mobile and TinyML. Task 6 is the first project milestone (see `project/`).
+
+```powershell
+python lab08/src/print_versions.py
+python lab08/src/lab8.py
+```
+
+Needs the trained Lab 7 weights in `data/lab07/`. ONNX files go to
+`data/lab08/` (not committed). See `lab08/report.md`.

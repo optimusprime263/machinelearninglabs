@@ -1,0 +1,4 @@
+calibration_data,static_quant_accuracy
+500 real training images,0.9099
+500 uniform-noise images,0.91
+500 black images,0.8398

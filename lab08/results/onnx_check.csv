@@ -1,0 +1,2 @@
+model,opset,max_abs_logit_difference,within_1e-4,pytorch_accuracy,onnxruntime_accuracy,onnx_file_kb
+baseline,17,7.62939453125e-06,True,0.911,0.911,4008.744140625
